@@ -1,4 +1,3 @@
-# Edubiss
 # EduBusiness – Education Management Platform
 
 EduBusiness is a mobile-based education management platform developed using **React Native, Node.js, and MongoDB**. It streamlines educational activities such as student enrollment, attendance tracking, live classes, and fee management through a centralized system.
